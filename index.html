@@ -951,6 +951,7 @@
             <div class="suggestions-wrapper">
                 <h3 class="suggestions-title">인기 트렌드 브랜드</h3>
                 <div class="chips-container" id="brandChips">
+                    <button class="brand-chip" data-brand="Guess">GUESS</button>
                     <button class="brand-chip" data-brand="Levi's">LEVI'S</button>
                     <button class="brand-chip" data-brand="Diesel">DIESEL</button>
                     <button class="brand-chip" data-brand="Calvin Klein">CALVIN KLEIN</button>
@@ -1188,6 +1189,20 @@
                 positive: "업계 최고 수준의 스트레치 데님 착용감 혁신, 이탈리아 장인 기술에서 비롯된 고품질 워시 디테일, 지속가능 패션 가치를 실천하는 리사이클 프로그램의 진정성.",
                 negative: "나이키, 리바이스 등 메가 브랜드 대비 아시아 시장 인지도 부족으로 마케팅 파급력이 제한적, 프리미엄 포지셔닝과 대중 접근성 사이의 포지셔닝 모호함.",
                 insight: "리플레이는 '입는 순간 느끼는 차이'를 무기로 충성 고객을 키우는 장인 데님 브랜드다. 지속가능성 이슈를 선점한 Re-Cycle 프로젝트가 미래 세대와의 브랜드 접점을 확장하고 있다."
+            },
+            "guess": {
+                name: "GUESS",
+                score: 92,
+                issues: [
+                    "2026 S/S 'Icons Reloaded' 캠페인: 브랜드 창립 45주년을 기념해 90년대 아이코닉 광고 비주얼을 현대적으로 재해석, 클로이 모레츠 주연의 필름 누아르 감성 화보가 전 세계 SNS 폭발적 화제.",
+                    "'GUESS Jeans' 서브라인 글로벌 확장: Z세대를 겨냥한 스트릿 감성의 독립 서브라인 'GUESS Jeans'가 도쿄·서울·밀라노 플래그십 동시 오픈으로 아시아 시장 본격 공략.",
+                    "폴 마르시아노 아카이브 전시 'Triangle': 45년 GUESS 헤리티지 광고 원본과 미발표 필름 컬렉션을 공개하는 순회 전시가 뉴욕·파리에서 대규모 관람 행렬 기록."
+                ],
+                collection: "올해 GUESS의 'Icons Reloaded' 컬렉션은 마르시아노 형제가 확립한 섹시하고 대담한 아메리칸 웨스턴 데님 미학을 2026년 감도로 정밀하게 업그레이드했습니다. 시그니처 역삼각형 로고가 새겨진 하이라이즈 부츠컷 진, 크롭 데님 재킷, 레오파드 프린트 블라우스 등이 런웨이와 매장 양쪽에서 강한 존재감을 드러내고 있습니다. 'GUESS Jeans' 서브라인은 오버사이즈 워크웨어 카고 데님, 그래픽 후디, 빈티지 로고 티셔츠 등 보다 영한 감성의 스트릿 라인업으로 10·20대 신규 팬덤을 빠르게 흡수 중입니다.",
+                keywords: ["#게스데님", "#IconsReloaded", "#GUESSJeans", "#삼각로고", "#90s감성부활", "#아메리칸웨스턴"],
+                positive: "시대를 초월하는 섹시하고 대담한 아메리칸 데님 미학의 일관성, 'GUESS Jeans' 서브라인을 통한 Z세대 신규 유입 전략의 효과, 45주년 아카이브 마케팅으로 강화된 헤리티지 브랜드 신뢰도.",
+                negative: "럭셔리와 매스 브랜드 사이 중간 포지셔닝의 모호함으로 프리미엄 이미지 구축에 한계, 아시아 시장 대비 유럽·북미 중심 마케팅으로 국내 인지도 격차 지속.",
+                insight: "GUESS는 '섹시함의 언어'를 가장 오래, 가장 일관되게 구사해온 데님 하우스다. 45주년을 기점으로 헤리티지 팬과 Z세대를 동시에 공략하는 투트랙 전략이 브랜드의 다음 황금기를 열 열쇠가 될 것이다."
             }
         };
 
@@ -1286,8 +1301,8 @@
             copyRawMarkdownBtn.addEventListener('click', copyReportAsMarkdown);
             printReportBtn.addEventListener('click', () => window.print());
 
-            // Auto-load LEVI'S as default
-            document.querySelector('[data-brand="Levi\'s"]').click();
+            // Auto-load GUESS as default
+            document.querySelector('[data-brand="Guess"]').click();
         }
 
         function toggleTheme() {
